@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="AccountApi.Tests/AccountApi.Tests.csproj" Id="e0123f54-d7eb-4419-8b91-0ffd15adffb3" />
   <Project Path="TestProject/TestProject.csproj" />
 </Solution>
